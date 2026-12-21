@@ -1,0 +1,10 @@
+{
+  "runtime/engines/jenkins85-8cdef0d85/boxedwine-shell.js": "294ab95775417afb92232ad5dc9c7eae9d1d4fc4c04a19070e9a5e2be4e9498b",
+  "runtime/engines/jenkins85-8cdef0d85/boxedwine.css": "6712a644ebf887ce353059bb5e4666ad538adfb711ed841ab357eddb87d9553b",
+  "runtime/engines/jenkins85-8cdef0d85/boxedwine.js": "b9c3e5b96181b03d62fd78ab92dac5f2ff23280f6c1dffa23b4689a536d23559",
+  "runtime/engines/jenkins85-8cdef0d85/boxedwine.wasm": "817a5097a4319a82e34b8672145053ed8a75e480e43b40f9a40f2fcb1e2531d9",
+  "runtime/engines/jenkins85-8cdef0d85/fsfs.js": "b1c5c04cd922335edd85f41fcfa78cebc9b2d9b5c1b69fc957f70656b3c4974a",
+  "runtime/filesystems/58/TinyCore15Wine11.0-web.zip": "a947c68d681312c66a0c168c183ca233ce551a8a8469c25f36fd28128253ea5d",
+  "runtime/player-bridge.js": "e30123503a7c7a41fc568ed2fe8a93a1f694f2834bf4cd9dce8f2eb5ec384a68",
+  "runtime/player.html": "6ae515656779cb96c47a4f32ca7fb51a3ac60859ac588ee259755dc4560885e4"
+}
