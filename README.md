@@ -4,7 +4,7 @@
 
 Click **Start game**, choose **Random Race**, then click inside the game and use the arrow keys. The first download is about 321 MB. Give the black screen a minute.
 
-I got Big Rigs running in a browser. The roads are still optional.
+I got Big Rigs running in a browser. REVERSE!
 
 **Disclaimer**
 
@@ -33,6 +33,5 @@ Open [the local player](http://127.0.0.1:39124/) in Chrome. On Windows, you can 
 
 The browser runs the original 32-bit CarZ.exe through [BoxedWine](https://github.com/danoon2/Boxedwine/tree/8cdef0d8538b8b375f25a715672ee3fb381897ca) and Wine 11 with WebGL. I tested the menu, Random Race and acceleration in Chrome.
 
-The setup script downloads the pinned runtime from [BoxedWine](https://www.boxedwine.org/test/) and verifies each file against runtime.json. The packer builds rigs.zip from your own game files. Both stay local.
+The setup script downloads the pinned runtime from [BoxedWine](https://www.boxedwine.org/test/) and verifies each file against runtime.json. 
 
-Big Rigs belongs to its respective rights holders. This is an unofficial browser launcher.
