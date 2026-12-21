@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Big Rigs | rybe.city</title>
+<style>
+  body { background:black; color:silver; text-align:center; margin:8px; }
+  header { background:navy; color:white; border-bottom:3px solid blue; padding:10px; }
+  h1 { font-size:clamp(20px,4vw,32px); margin:0; }
+  button { font:inherit; margin:4px; }
+  iframe { display:block; background:black; margin:auto; border:0; width:min(100%,1100px); height:min(74vh,75vw); }
+  iframe:fullscreen { width:100vw; height:100vh; }
+  pre { white-space:pre-wrap; overflow-wrap:anywhere; text-align:left; }
+</style>
+</head>
+<body>
+<header><h1>Big Rigs: Over the Road Racing</h1></header>
+<p id="status" role="status">Local Steam copy · Allow about a minute for the menu.</p>
+<button id="play">Start game</button>
+<button id="full" disabled>Fullscreen</button>
+<button id="stop" disabled>Stop</button>
+<main></main>
+<details><summary>Emulator log</summary><pre></pre></details>
+<script>
+  const play = document.querySelector('#play');
+  const full = document.querySelector('#full');
+  const stop = document.querySelector('#stop');
+  const message = document.querySelector('#status');
+  const output = document.querySelector('pre');
+  let frame;
+  play.onclick = () => {
+    frame = document.createElement('iframe');
+    frame.title = 'Big Rigs';
+    frame.allow = 'autoplay; fullscreen';
+    frame.src = '/runtime/player.html?demo=rigs';
+    document.querySelector('main').append(frame);
+    output.textContent = '';
+    message.textContent = 'Loading Wine and the game from this computer…';
+    play.disabled = true;
+    full.disabled = stop.disabled = false;
+    frame.focus();
+  };
+  full.onclick = () => frame.requestFullscreen();
+  stop.onclick = () => {
+    frame.remove();
+    frame = null;
+    full.disabled = stop.disabled = true;
+    play.disabled = false;
+    message.textContent = 'Stopped';
+  };
+  window.addEventListener('message',event => {
+    if(event.origin !== location.origin || !frame || event.source !== frame.contentWindow) return;
+    const {source,type,text} = event.data || {};
+    if(source !== 'boxedwine-player') return;
+    if(type === 'log') {
+      output.textContent = (output.textContent + text).slice(-18000);
+      if (text.includes('Using the WebGL-compatible profile')) {
+        message.textContent = 'Click inside the game and use the arrow keys.';
+      }
+    }
+    if(type === 'started') message.textContent = 'The screen may stay black for about a minute. Click inside the game to play.';
+    if(type === 'error' || type === 'ended') message.textContent = text || 'The program exited. See the emulator log below.';
+  });
+</script>
+</body>
+</html>
+
+
