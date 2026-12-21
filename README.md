@@ -6,6 +6,10 @@ Click **Start game**, choose **Random Race**, then click inside the game and use
 
 I got Big Rigs running in a browser. REVERSE!
 
+**This project is source-available. It is not open source.**
+
+The [MIT + NO CLAUDE License](LICENSE) (`LicenseRef-MITNC-1.0`) covers the original launcher code and documentation only. Game files and third-party software are excluded.
+
 **Disclaimer**
 
 Of Course its Vibecoded, do you think im some kind of genius?

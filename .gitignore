@@ -1,6 +1,7 @@
 /*
 !/.gitignore
 !/README.md
+!/LICENSE
 !/Start-Rigs.cmd
 !/play.mjs
 !/pack.py
