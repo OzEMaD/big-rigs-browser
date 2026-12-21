@@ -1,0 +1,11 @@
+{
+  "runtime": {
+    "source": "./runtime/engines/jenkins85-8cdef0d85/",
+    "filesystemSource": "./runtime/filesystems/58/TinyCore15Wine11.0-web.zip"
+  },
+  "demos": [{
+    "id":"rigs",
+    "title":"Big Rigs: Over the Road Racing",
+    "params":{"app":"rigs.zip","appBase":"./","p":"CarZ.exe","resolution":"800x600","bpp":"32","auto":"true","wine-override":"nomono"}
+  }]
+}
